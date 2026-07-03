@@ -1,0 +1,22 @@
+[
+  {
+    "ContainingType": "TiendaAPI.Controllers.CategoriasController",
+    "Method": "Lista",
+    "RelativePath": "api/Categorias/ListaCategorias",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "TiendaAPI.Controllers.ProductosController",
+    "Method": "Lista",
+    "RelativePath": "api/Productos/ListaProductos",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  }
+]

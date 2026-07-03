@@ -1,0 +1,25 @@
+<section class="carrusel">
+  <div class="carrusel-track" [style.transform]="'translateX(-' + (indiceActivo() * 100) + '%)'">
+    <img class="slide" *ngFor="let img of imagenesPromos" [src]="img" alt="Promoción">
+  </div>
+
+  <button class="control izq" (click)="anterior()">‹</button>
+  <button class="control der" (click)="siguiente()">›</button>
+
+  <div class="indicadores">
+    <span *ngFor="let img of imagenesPromos; let i = index"
+          [class.activo]="i === indiceActivo()"
+          (click)="irA(i)"></span>
+  </div>
+</section>
+
+<section class="destacados">
+  <h3>Destacados por categoría</h3>
+  <div class="grid-destacados">
+    <div class="tarjeta-producto" *ngFor="let producto of productosDestacados">
+      <img [src]="producto.imagen" [alt]="producto.nombre">
+      <p class="nombre-prod">{{ producto.nombre }}</p>
+      <p class="precio">${{ producto.precio | number:'1.2-2' }}</p>
+    </div>
+  </div>
+</section>

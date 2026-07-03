@@ -1,0 +1,86 @@
+.cabecera {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 14px 48px;
+  background: var(--blanco);
+  border-bottom: 1px solid #f0e8d8;
+  box-shadow: var(--sombra);
+  position: sticky;
+  top: 0;
+  z-index: 100;
+}
+
+.logo {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+}
+
+.logo img {
+  width: 110px;
+  height: 53px;
+  object-fit: contain;
+  background: var(--crema);
+  padding: 4px;
+}
+
+.marca {
+  display: flex;
+  flex-direction: column;
+  line-height: 1.15;
+}
+
+.nombre {
+  font-size: 1.55rem;
+  font-weight: 700;
+  color: var(--marino);
+  letter-spacing: -0.3px;
+}
+
+.slogan {
+  font-size: 0.68rem;
+  font-weight: 600;
+  letter-spacing: 1px;
+  text-transform: uppercase;
+  color: var(--verde);
+}
+
+nav {
+  display: flex;
+  gap: 32px;
+}
+
+nav a {
+  text-decoration: none;
+  color: var(--marino);
+  font-weight: 500;
+  font-size: 0.95rem;
+  padding-bottom: 4px;
+  border-bottom: 2px solid transparent;
+  transition: border-color .25s, color .25s, opacity .25s;
+  opacity: .75;
+}
+
+nav a:hover {
+  opacity: 1;
+  border-bottom-color: var(--amarillo);
+}
+
+nav a.activo {
+  opacity: 1;
+  color: var(--rosa);
+  border-bottom-color: var(--rosa);
+  font-weight: 600;
+}
+
+@media (max-width: 640px) {
+  .cabecera {
+    padding: 12px 20px;
+    flex-direction: column;
+    gap: 12px;
+  }
+  nav {
+    gap: 20px;
+  }
+}

@@ -1,0 +1,116 @@
+.buscador {
+  padding: 32px 40px 20px;
+  background: linear-gradient(180deg, var(--crema), #FBF6EA);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.buscador input {
+  width: 100%;
+  max-width: 420px;
+  padding: 12px 20px;
+  border-radius: 24px;
+  border: 1.5px solid #f0d8db;
+  background: var(--blanco);
+  font-size: 14px;
+  font-family: inherit;
+  margin-bottom: 18px;
+  box-shadow: var(--sombra);
+  transition: border-color .2s, box-shadow .2s;
+}
+
+.buscador input:focus {
+  outline: none;
+  border-color: var(--rosa);
+  box-shadow: 0 0 0 3px rgba(245, 166, 172, .25);
+}
+
+.filtros-categoria {
+  display: flex;
+  gap: 10px;
+  flex-wrap: wrap;
+  justify-content: center;
+}
+
+.filtros-categoria button {
+  padding: 8px 18px;
+  border: 1.5px solid var(--marino);
+  background: var(--blanco);
+  color: var(--marino);
+  border-radius: 24px;
+  cursor: pointer;
+  font-size: 13px;
+  font-weight: 500;
+  font-family: inherit;
+  transition: background .2s, color .2s, transform .15s;
+}
+
+.filtros-categoria button:hover {
+  transform: translateY(-2px);
+}
+
+.filtros-categoria button.activo {
+  background: var(--marino);
+  color: var(--crema);
+  border-color: var(--marino);
+}
+
+.galeria {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(230px, 1fr));
+  gap: 24px;
+  padding: 32px 40px 48px;
+}
+
+.tarjeta-producto {
+  background: var(--blanco);
+  border-radius: var(--radio);
+  padding: 16px;
+  text-align: center;
+  box-shadow: var(--sombra);
+  transition: transform .25s, box-shadow .25s;
+}
+
+.tarjeta-producto:hover {
+  transform: translateY(-6px);
+  box-shadow: var(--sombra-hover);
+}
+
+.tarjeta-producto img {
+  width: 100%;
+  height: 170px;
+  object-fit: cover;
+  border-radius: 12px;
+}
+
+.tarjeta-producto h3 {
+  font-size: 14.5px;
+  font-weight: 600;
+  color: var(--marino);
+  margin: 12px 0 4px;
+}
+
+.tarjeta-producto p {
+  font-size: 12.5px;
+  color: #7b8397;
+  margin: 0 0 8px;
+  line-height: 1.4;
+}
+
+.precio {
+  font-weight: 700;
+  color: var(--verde);
+  font-size: 15px;
+}
+
+.sin-resultados {
+  text-align: center;
+  color: #a3a9b8;
+  padding: 60px 20px;
+  font-size: 14px;
+}
+
+@media (max-width: 640px) {
+  .buscador, .galeria { padding-left: 20px; padding-right: 20px; }
+}

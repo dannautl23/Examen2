@@ -1,0 +1,29 @@
+.footer {
+  background: linear-gradient(135deg, var(--marino), #16233F);
+  color: var(--crema);
+  text-align: center;
+  padding: 36px 20px 28px;
+  margin-top: 60px;
+}
+
+.footer-marca {
+  font-weight: 700;
+  font-size: 1.05rem;
+  color: var(--amarillo);
+  letter-spacing: 0.3px;
+  margin-bottom: 10px;
+}
+
+.footer p {
+  margin: 4px 0;
+  font-size: 13px;
+  color: #dfe4ee;
+}
+
+.footer-copy {
+  font-size: 11px;
+  color: #8b96ad;
+  margin-top: 14px;
+  padding-top: 14px;
+  border-top: 1px solid rgba(255,255,255,0.08);
+}

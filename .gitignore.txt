@@ -1,0 +1,18 @@
+# Visual Studio
+.vs/
+**/.vs/
+bin/
+**/bin/
+obj/
+**/obj/
+
+# Archivos de usuario
+*.user
+*.suo
+
+# Angular
+**/node_modules/
+**/.angular/
+
+# VS Code
+.vscode/

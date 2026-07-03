@@ -1,0 +1,32 @@
+<div class="buscador">
+  <input
+    type="text"
+    placeholder="Buscar productos..."
+    [ngModel]="textoBusqueda()"
+    (ngModelChange)="textoBusqueda.set($event)">
+
+  <div class="filtros-categoria">
+    <button (click)="categoriaSeleccionada.set(null)"
+            [class.activo]="categoriaSeleccionada() === null">
+      Todas
+    </button>
+    <button *ngFor="let cat of categorias()"
+            (click)="categoriaSeleccionada.set(cat.categoriaId)"
+            [class.activo]="categoriaSeleccionada() === cat.categoriaId">
+      {{ cat.nombre }}
+    </button>
+  </div>
+</div>
+
+<div class="galeria">
+  <div class="tarjeta-producto" *ngFor="let producto of productosFiltrados()">
+    <img [src]="producto.imagen" [alt]="producto.nombre">
+    <h3>{{ producto.nombre }}</h3>
+    <p>{{ producto.descripcion }}</p>
+    <p class="precio">${{ producto.precio }}</p>
+  </div>
+</div>
+
+<p *ngIf="productosFiltrados().length === 0" class="sin-resultados">
+  No se encontraron productos.
+</p>
